@@ -1,0 +1,47 @@
+OWON,SPE3102,24430486,FV:V5.2.0
+[1/22] 18:27:25 set 5.04 V, settling 10s
+    done: 1082 rows, PSU 5.049 V 0.155 A -> cal_05.04V_20261001_182725.csv
+[2/22] 18:30:35 set 5.10 V, settling 10s
+    done: 1081 rows, PSU 5.109 V 0.144 A -> cal_05.10V_20261001_182725.csv
+[3/22] 18:33:46 set 6.04 V, settling 10s
+    done: 1081 rows, PSU 6.059 V 0.139 A -> cal_06.04V_20261001_182725.csv
+[4/22] 18:36:56 set 6.10 V, settling 10s
+    done: 1081 rows, PSU 6.119 V 0.122 A -> cal_06.10V_20261001_182725.csv
+[5/22] 18:40:07 set 7.04 V, settling 10s
+    done: 1081 rows, PSU 7.059 V 0.140 A -> cal_07.04V_20261001_182725.csv
+[6/22] 18:43:17 set 7.10 V, settling 10s
+    done: 1081 rows, PSU 7.119 V 0.120 A -> cal_07.10V_20261001_182725.csv
+[7/22] 18:46:28 set 8.04 V, settling 10s
+    done: 1081 rows, PSU 8.069 V 0.128 A -> cal_08.04V_20261001_182725.csv
+[8/22] 18:49:38 set 8.10 V, settling 10s
+    done: 1081 rows, PSU 8.129 V 0.112 A -> cal_08.10V_20261001_182725.csv
+[9/22] 18:52:49 set 9.04 V, settling 10s
+    done: 1081 rows, PSU 9.069 V 0.114 A -> cal_09.04V_20261001_182725.csv
+[10/22] 18:55:59 set 9.10 V, settling 10s
+    done: 1081 rows, PSU 9.129 V 0.091 A -> cal_09.10V_20261001_182725.csv
+[11/22] 18:59:10 set 10.04 V, settling 10s
+    done: 1081 rows, PSU 10.059 V 0.085 A -> cal_10.04V_20261001_182725.csv
+[12/22] 19:02:20 set 10.10 V, settling 10s
+    done: 1081 rows, PSU 10.119 V 0.113 A -> cal_10.10V_20261001_182725.csv
+[13/22] 19:05:31 set 11.04 V, settling 10s
+    done: 1081 rows, PSU 11.079 V 0.097 A -> cal_11.04V_20261001_182725.csv
+[14/22] 19:08:41 set 11.10 V, settling 10s
+    done: 1081 rows, PSU 11.130 V 0.082 A -> cal_11.10V_20261001_182725.csv
+[15/22] 19:11:52 set 12.04 V, settling 10s
+    done: 1081 rows, PSU 12.070 V 0.079 A -> cal_12.04V_20261001_182725.csv
+[16/22] 19:15:02 set 12.10 V, settling 10s
+    done: 1081 rows, PSU 12.130 V 0.080 A -> cal_12.10V_20261001_182725.csv
+[17/22] 19:18:13 set 13.04 V, settling 10s
+    done: 1081 rows, PSU 13.080 V 0.077 A -> cal_13.04V_20261001_182725.csv
+[18/22] 19:21:23 set 13.10 V, settling 10s
+    done: 1081 rows, PSU 13.130 V 0.078 A -> cal_13.10V_20261001_182725.csv
+[19/22] 19:24:34 set 14.04 V, settling 10s
+    done: 1081 rows, PSU 14.080 V 0.076 A -> cal_14.04V_20261001_182725.csv
+[20/22] 19:27:44 set 14.10 V, settling 10s
+    done: 1081 rows, PSU 14.139 V 0.092 A -> cal_14.10V_20261001_182725.csv
+[21/22] 19:30:55 set 15.04 V, settling 10s
+    done: 1081 rows, PSU 15.070 V 0.074 A -> cal_15.04V_20261001_182725.csv
+[22/22] 19:34:05 set 15.10 V, settling 10s
+    done: 1081 rows, PSU 15.129 V 0.088 A -> cal_15.10V_20261001_182725.csv
+ALL DONE. Combined: /home/geezgod/adc_cal/cal_all_20261001_182725.csv
+Output left ON at 15.100 V
